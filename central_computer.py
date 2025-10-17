@@ -264,5 +264,3 @@ class VotingAlgorithm:
         trimmed = sorted_times[trim_count:n - trim_count]
         return sum(trimmed) / len(trimmed) if trimmed else 0.0
 
-
-# Update
