@@ -342,3 +342,5 @@ def get_error_type_from_string(error_name: str) -> ErrorType:
     
     return error_map.get(error_name.lower(), ErrorType.NONE)
 
+
+# Update
