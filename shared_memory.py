@@ -249,5 +249,3 @@ class SharedMemory:
         with self._lock:
             return self._consensus_history.copy()
 
-
-# Update
