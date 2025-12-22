@@ -380,5 +380,3 @@ class MainWindow:
         if self.status_label:
             self.status_label.config(text=message)
 
-
-# Update
