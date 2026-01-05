@@ -1,0 +1,19 @@
+# Symulacja Serwerów Czasu - System POB
+# 
+# Ten projekt wykorzystuje TYLKO standardową bibliotekę Pythona:
+# - tkinter (GUI)
+# - threading (wątki, semafory)
+# - time
+# - random
+# - enum
+# - typing
+#
+# Brak zewnętrznych zależności zgodnie z wymaganiami projektu.
+#
+# UWAGA: tkinter wymaga Tcl/Tk zainstalowanego na poziomie systemu.
+# Na macOS jeśli występuje błąd z Tcl/Tk, użyj Pythona z Homebrew:
+#   brew install python-tk@3.12
+#   /opt/homebrew/bin/python3.12 main.py
+
+
+# Update
