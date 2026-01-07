@@ -14,6 +14,3 @@
 # Na macOS jeśli występuje błąd z Tcl/Tk, użyj Pythona z Homebrew:
 #   brew install python-tk@3.12
 #   /opt/homebrew/bin/python3.12 main.py
-
-
-# Update

@@ -100,6 +100,3 @@ gdzie `delta` to rzeczywisty upływ czasu od ostatniej aktualizacji.
 ## Autor
 
 Projekt studencki na przedmiot "Systemy/Przetwarzanie Odporne Na Błędy"
-
-
-# Update
